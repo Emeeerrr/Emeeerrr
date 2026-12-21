@@ -43,8 +43,8 @@ class Emerson:
 ### 💼 Experience
 
 - **Senior AI Engineer — [Rappi](https://www.rappi.com)** · *Jul 2026 – present*<br/>AI-powered products and internal platforms: the Integrators Portal and a WhatsApp-based AI agent for integration support.
-- **AI Engineer — Cadre AI** · *Jan 2026 – Jul 2026*<br/>Production RAG systems, conversational agents and LLM evaluation workflows for client applications.
-- **Software Developer (Intern → Full-time) — Bancolombia** · *Jan 2024 – Jan 2026*<br/>Automated accounting and financial-statement workflows for Grupo Cibest — **80%+ less manual effort** — with Angular, Flask, PostgreSQL and AWS.
+- **AI Engineer — [Cadre AI](https://cadre.ai)** · *Jan 2026 – Jul 2026*<br/>Production RAG systems, conversational agents and LLM evaluation workflows for client applications.
+- **Software Developer (Intern → Full-time) — [Bancolombia](https://www.bancolombia.com/personas)** · *Jan 2024 – Jan 2026*<br/>Automated accounting and financial-statement workflows for Grupo Cibest — **80%+ less manual effort** — with Angular, Flask, PostgreSQL and AWS.
 - **Freelance** · *ongoing*<br/>Designing and launching Shopify and Tienda Nube stores for small and medium businesses.
 
 ### 🛠️ Stack
